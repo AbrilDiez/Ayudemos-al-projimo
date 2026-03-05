@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4eee7;
+    color: #5a4634;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #e8ddd0;
+    padding: 20px;
+    text-align: center;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #6b4f3a;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a67854;
+}
+
+
+section {
+    padding: 60px 10%;
+}
+
+
+#inicio {
+    text-align: center;
+    background-color: #e8ddd0;
+    padding: 80px 20px;
+}
+
+#inicio h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+#inicio p {
+    margin-bottom: 25px;
+}
+
+
+button {
+    background-color: #b8875a;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #9c6d44;
+}
+
+
+#sobre article {
+    margin-top: 20px;
+}
+
+
+#ayudar {
+    text-align: center;
+}
+
+#ayudar article {
+    display: inline-block;
+    width: 250px;
+    background-color: #e8ddd0;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+
+#galeria article {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#galeria img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+#galeria img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+
+#estadisticas {
+    text-align: center;
+    background-color: #e8ddd0;
+}
+
+#estadisticas article p {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+
+form {
+    max-width: 500px;
+    margin: auto;
+    margin-top: 20px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #d6c4b2;
+    border-radius: 5px;
+}
+
+textarea {
+    resize: none;
+    height: 100px;
+}
+
+
+footer {
+    background-color: #d8c6b5;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+@media (max-width: 768px) {
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #galeria article {
+        grid-template-columns: 1fr;
+    }
+
+    #ayudar article {
+        width: 100%;
+    }
+
+}

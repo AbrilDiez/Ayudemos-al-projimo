@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ayudemos al Prójimo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    #galeria article {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    #galeria img {
+        width: 250px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+</style>
+<link rel="stylesheet" href="stylesheet.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Ayudemos al Prójimo</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre">Sobre el Proyecto</a></li>
+            <li><a href="#ayudar">Cómo Ayudar</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#estadisticas">Estadísticas</a></li>
+            <li><a href="#donacion">Donar</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<section id="inicio">
+    <article>
+        <h2>Unidos podemos cambiar vidas</h2>
+        <p>
+            Proyecto solidario anual del Colegio Intelecto enfocado en ayudar a familias necesitadas.
+        </p>
+        <button>Apoyar la causa</button>
+    </article>
+</section>
+
+
+<section id="sobre">
+    <h2>Sobre el Proyecto</h2>
+
+    <article>
+        <h3>Historia</h3>
+        <p>
+            El proyecto nació con el propósito de fomentar la solidaridad y el compromiso social en los estudiantes.
+        </p>
+    </article>
+
+    <article>
+        <h3>Objetivos</h3>
+        <p>
+            Recaudar donaciones, apoyar familias vulnerables y promover valores humanos.
+        </p>
+    </article>
+
+    <article>
+        <h3>Impacto Social</h3>
+        <p>
+            Hemos beneficiado a múltiples comunidades a lo largo de los años.
+        </p>
+    </article>
+</section>
+
+
+<section id="ayudar">
+    <h2>Cómo Puedes Ayudar</h2>
+
+    <article>
+        <h3>Donación en Efectivo</h3>
+        <p>Aportes económicos voluntarios.</p>
+    </article>
+
+    <article>
+        <h3>Donación de Materiales</h3>
+        <p>Pintura, ropa, alimentos, materiales de construcción y más.</p>
+    </article>
+
+    <article>
+        <h3>Voluntariado</h3>
+        <p>Participa activamente en nuestras actividades.</p>
+    </article>
+</section>
+
+
+<section id="galeria">
+    <h2>Galería</h2>
+
+    <article>
+        <img src="ayudemos1.png" alt="Actividad 1">
+        <img src="ayudemos2.png" alt="Actividad 2">
+        <img src="ayudemos3.png" alt="Actividad 3">
+        <img src="ayudemos4.png" alt="Actividad 4">
+    </article>
+</section>
+
+
+<section id="estadisticas">
+    <h2>Nuestro Impacto</h2>
+
+    <article>
+        <p><strong class="contador" data-objetivo="150"></strong> Familias Ayudadas</p>
+        <p><strong class="contador" data-objetivo="8"></strong> Años del Proyecto</p>
+        <p><strong class="contador" data-objetivo="500"></strong> Donaciones Recibidas</p>
+    </article>
+</section>
+
+
+<section id="donacion">
+    <h2>Formulario de Donación</h2>
+
+    <article>
+        <form>
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre"><br><br>
+
+            <label for="correo">Correo Electrónico:</label><br>
+            <input type="email" id="correo" name="correo"><br><br>
+
+            <label for="tipo">Tipo de Donación:</label><br>
+            <select id="tipo" name="tipo">
+                <option value="efectivo">Efectivo</option>
+                <option value="materiales">Materiales</option>
+                <option value="voluntariado">Voluntariado</option>
+            </select><br><br>
+
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea id="mensaje" name="mensaje"></textarea><br><br>
+
+            <button type="submit">Enviar Donación</button>
+        </form>
+    </article>
+</section>
+
+
+<footer>
+    <p>Colegio Intelecto</p>
+    <p>Proyecto Ayudemos al Prójimo 2026</p>
+    <p>Desarrollado por: Abril Diez - Maria Jose</p>
+</footer>
+
+<script src="js.js"></script>
+
+</body>
+</html>
